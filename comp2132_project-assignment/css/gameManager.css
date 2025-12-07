@@ -1,0 +1,160 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game_board {
+    border: 1px solid green;
+    /*display: flex;*/
+    display: none;
+    flex: 1;
+    height: 400px;
+    margin: 20px;
+    position: relative;
+}
+
+.player1_board, .player2_board {
+    border: 1px solid black;
+    display: flex;
+    flex: 1;
+}
+
+/* Button Styles ------------------------------------------------ */
+.button_container {
+    background: white;
+    /*border: 1px solid green;*/
+    bottom: 20px;
+    display: flex;
+    position: absolute;
+    padding: 10px;
+    left: 50%;
+    transform: translate(-50%);
+    width: 150px;
+}
+
+.roll_die {
+    border-width: 1px;
+    border-radius: 10px;
+    cursor: pointer;
+    flex: 1;
+    font-size: 20px;
+    padding: 10px;
+}
+/* Button Styles ------------------------------------------------ */
+
+
+.player1_board {
+    border: 1px solid blue;
+    position: relative;
+}
+
+.player2_board {
+    border: 1px solid blue;
+    /* This position is set to relative in relations to setting up the
+       player1_board and player2_board to itself. */
+    position: relative;
+}
+
+.player_stats-relative {
+    /* Marks this container as relative to later use to position the
+       players' stat and dice board. See below for details.*/
+    position: relative;
+}
+
+/* Player Stats ------------------------------------------------- */
+#player1_stats {
+    border: 1px solid red;
+    bottom: 20px;
+    display: flex;
+    left: 20px; /* Similar settings as #player2_stats below. */
+    position: absolute;
+    right: 20px;
+}
+
+.player1_board img {
+    /* Flips the image horizontally to face the right. */
+    transform: scaleX(-1);
+}
+
+#player2_stats {
+    border: 1px solid red;
+    display: flex;
+    left: 0; /* With the position set to absolute, below, left: 0 and right: 20px
+                ensures that the div container stretches to fit the outer container
+                despite the change in browser dimensions or monitor resolutions.
+                */
+    margin-left: 20px;
+    /* This position is in relation to the player2_board */
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+
+.avatar_portrait {
+    border: 3px solid green;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+
+.score-absolute {
+    font-size: 30px;
+    position: absolute;
+    left: 70px;
+    transform: translate(0, -50%);background-color: white;
+}
+/* Player Stats ------------------------------------------------- */
+
+/* Player Dice Board -------------------------------------------- */
+.player1_dice-board {
+    border: 1px solid green;
+    height: 230px;
+    left: 0;
+    margin: 20px;
+    /* This position is in relation to the .player1_board. */
+    position: absolute;
+    right: 0;
+}
+
+.player2_dice-board {
+    border: 1px solid green;
+    bottom: 0;
+    height: 230px;
+    left: 0;
+    margin: 20px;
+    /* This position is in relation to the .player2_board. */
+    position: absolute;
+    right: 0;
+}
+
+.player1_dice-board, .player2_dice-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player1_dice-board img, .player2_dice-board img {
+    border: 2px solid black;
+    border-radius: 10%;
+    height: 125px;
+    margin: 20px;
+    width: 125px;
+}
+/* Player Dice Board -------------------------------------------- */
+
+#p1_current-total, #p2_current-total {
+    align-items: center;
+    /*border: 1px solid green;*/
+    display: flex;
+    font-family: "Times New Roman", serif;
+    font-size: 70px;
+    font-weight: lighter;
+    justify-content: center;
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+}
+

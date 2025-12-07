@@ -1,0 +1,31 @@
+#modal_relative {
+    position: relative;
+}
+
+#modal_absolute {
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 470px;
+}
+
+.modal_container {
+    border: 1px solid orange;
+    width: 80%;
+}
+
+#right_arrow {
+    cursor: pointer;
+    /* Shifts from left side of container to the right side. */
+    left: 105%;
+    position: absolute;
+    /*border: 1px solid red;*/
+    /* Relative to the parent container, #modal_1, 50% from the top.*/
+    top: 50%;
+    /* Relative to itself, the #right_arrow, shift 50% its width and height from
+       the top of itself. */
+    transform: translate(-50%, -50%);
+}
+
+

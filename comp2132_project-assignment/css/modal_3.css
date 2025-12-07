@@ -1,0 +1,135 @@
+#modal_3 {
+    /*display: flex; !* Comment this out when finished. Return to display: none. *!*/
+    display: none;
+    height: 100%;
+}
+
+#modal_3 div:not(:nth-child(3)) {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+
+#left_modal_3 {
+    border: 1px solid green;
+}
+
+/* FLips the image on its y-axis.
+   - I wanted the images to face each other. */
+#left_modal_3 img {
+    transform: scaleX(-1);
+}
+
+#right_modal_3 {
+    border: 1px solid blue;
+}
+
+/* - Resizes image to fit container.
+   - Added round border to highlight image and the fact that
+     each of the images were manually cropped there is a
+     slight variation on how the images are displayed.
+   - And as such there is an unwanted white space that is
+     inherently part of the image.
+   - Without the border displayed on a white background it
+     makes image seems as if position differently - this
+     is the issue with all the avatar images.
+   - Originally I also wanted to apply a max-width of 100%
+     but the image itself bled into and out of its container
+     which is/was unwanted - so I adjusted it down to 80%
+     instead.
+     */
+.modal_3-avatar_img {
+    background-color: black;
+    border-radius: 50%;
+    border: 3px solid green;
+    display: flex;
+    height: auto;
+    /* [PROBLEM]
+       - Had issues with the original setting: 'max-width: 400;', depending
+         on the monitors resolution, it was displaying the image differently.
+       - On larger resolution monitor, the image was overflowing out of
+         its container. While on smaller resolutions it seemed to
+         fit with no issues.
+       [FIXED]
+       - Now with the slight change, the current setting it is now
+         displaying across all resolution consistently.
+         */
+    /* max-width: 400px; */
+    width: 380px;
+}
+
+/* Image Position ---------------------------------------*/
+.modal_3-relative {
+    position: relative;
+}
+
+.playerName_absolute {
+    position: absolute;
+}
+/* Image Position ---------------------------------------*/
+
+/* Image Styles -----------------------------------------*/
+#modal_3  h2 {
+    background-color: white;
+    left: 50%;
+    top: 10px;
+    transform: translate(-50%);   /* Relative to itself. */
+    z-index: 1;
+}
+/* Image Styles -----------------------------------------*/
+
+/* Button Position --------------------------------------*/
+.modal_3-relative {
+    position: relative;
+}
+
+.button_absolute {
+    position: absolute;
+}
+/* Button Position --------------------------------------*/
+
+/* Button Styles ----------------------------------------*/
+#modal_3 button {
+    bottom: 20px;
+    left: 50%;
+    margin: 5px;
+    padding: 10px;
+    transform: translate(-50%);   /* Relative to itself. */
+}
+/* Button Styles ----------------------------------------*/
+
+.versus-absolute img {
+    /*border: 1px solid green;*/
+    display: none;
+    height: auto;
+    position: absolute;
+    /* Each of these 'right' properties were not give me the
+       exact position of the image where I want it positioned which is
+       exactly 50% of the modal container width, that is down the middle
+       where the blue vertical line separating the left and
+       right containers.
+       - For some reason it has/had been giving me issues.
+       - It seems the solution is to use the 'left' property
+         instead.  It seems to have worked... so far.
+         */
+    /* right: 25% */
+    /* right: 50% */
+    left: 50%;
+    top: 43%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+}
+
+.start_game {
+    display: none;
+    /* Had to specify index greater than 0 or at least
+       z-index greater than the Randomize Opponent button,
+       - Since this button overlaps the other, the clickable
+         function does not seem to work.
+       - The other button was overriding this button,
+         event when the Randomize Opponent button was hidden
+         out of sight.
+         */
+    z-index: 1;
+}

@@ -1,0 +1,193 @@
+/* Modal flex ratios */
+#modal_2 {
+    /*display: flex;*/
+    display: none;
+    height: 100%;
+}
+
+form {
+    flex: 3;
+    border: 1px solid blue;
+    padding: 20px;
+}
+
+#preview {
+    flex: 2;
+    border: 1px solid green;
+}
+/* Modal flex ratios */
+
+/* Wanted to increase the padding inside the input field container, seemed too cramped. */
+.name_input input {
+    padding: 3px 3px 3px 5px;
+}
+
+/* Choose Avatar: -------------------------------------------------------------------------------*/
+/* - The images as radio buttons are based on my previous assignments, I have used
+     that as a starting point and frame of reference.
+   */
+.round_img-container {
+    /* - After inserting the img into the span element the image did not
+         center vertically or horizontally correctly, so a display: flex;
+         is applied to fix that issue.
+       - Changed the default square shaped container to round.*/
+    align-items: center;
+    display: flex;
+    border: 2px solid black;
+    /* - Changed the default square shaped container to round. */
+    border-radius: 50%;
+    height: 45px;
+    justify-content: center;
+    width: 45px;
+}
+
+/* - Reduced the size of the original images to fit nicely within container.
+   */
+.round_img-container img {
+    height: 40px;
+    cursor: pointer;
+    width: 40px;
+}
+
+#player_1-name {
+    width: 60%;
+}
+
+#avatar_input-selections {
+    /* - The display flex and flex-direction is set to display horizontally
+         across the container it resides in.
+       */
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    width: 80%;
+}
+
+
+/* Removes the default radio 'button' selector.*/
+.avatar_input input[type="radio"] {
+    display: none;
+}
+
+/* - After the removal of the default radio 'button' there needed to be away
+     to visually indicate a selection has been made when the images
+     are clicked on a selected or checked image.
+   - */
+form #avatar_input-selections input[type="radio"]:checked + .round_img-container {
+    border-color: green;
+    border-width: 6px;
+}
+
+.round_img-container:hover {
+    border-color: blue;
+    border-width: 6px;
+}
+/* Choose Avatar: -------------------------------------------------------------------------------*/
+
+
+/* Choose Dice: ---------------------------------------------------------------------------------*/
+/* 1. Remove input radio: */
+.dice_input input[type="radio"] {
+    display: none;
+}
+
+/* 2. Apply width and height to dice images to fit container. */
+.dice_input img {
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+}
+
+/* 3. Apply dice container styles house dice images. */
+.dice_img-container {
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    height: 45px;
+    justify-content: center;
+    width: 45px;
+
+}
+
+/* 4. Resize dice images to fit container.
+      NO need to do that here as dice images fit. */
+
+/* 5. Apply the checked effect on dice images/container */
+form #dice_input-selections input[type="radio"]:checked + .dice_img-container {
+    border-color: green;
+    border-width: 6px;
+}
+
+/* 6. Apply the hover effect when mouse hovers over each dice radio. */
+.dice_img-container:hover {
+    border-color: blue;
+    border-width: 6px;
+}
+
+/* 7. Adjust width of the dice_input-selections fieldset */
+#dice_input-selections {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    width: 55%;
+}
+/* Choose Dice: ---------------------------------------------------------------------------------*/
+
+/* Avatar Preview: ------------------------------------------------------------------------------*/
+#preview {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    /* - Instead of centering vertically, it stretches to fill vertically,
+         creating a distorted image. */
+    /* - Upon further investigating, the default vertical stretched effect
+         comes form 'align-items: stretch', instead.
+       - Removed 'align-content: center', issue remains.
+       - The fix is to use 'align-items: center' instead. */
+    /* align-content: center; */
+    padding: 20px;
+}
+
+#preview img {
+    /*border: 1px solid red;*/
+    display: block;
+    height: auto;
+
+    max-width: 100%;
+}
+
+.preview_relative {
+    position: relative;
+}
+
+#preview_absolute {
+    position: absolute;
+    top: 20px;
+}
+/* Avatar Preview: ------------------------------------------------------------------------------*/
+
+/* Submit Button Placement: ---------------------------------------------------------------------*/
+#form_relative {
+    position: relative;
+}
+
+#form_button-absolute {
+    bottom: 20px;
+    padding: 10px;
+    position: absolute;
+    right: 20px;
+}
+/* Submit Button Placement: ---------------------------------------------------------------------*/
+
+.error_messages ul {
+    margin-top: 5px;
+    list-style-type: none;
+}
+.error_messages li {
+    font-size: small;
+}

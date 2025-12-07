@@ -1,0 +1,31 @@
+#modal_1 {
+     border: 1px solid red;
+     /*display: flex; */
+     display: flex;
+     height: 100%;
+
+ }
+
+#modal_1 div:nth-child(1) {
+    align-items: center;
+    border: 1px solid black;
+    display: flex;
+    flex: 2;
+    justify-content: center;
+}
+
+#modal_1 div:nth-child(2) {
+    border: 1px solid black;
+    flex: 3;
+    padding: 20px;
+}
+
+#big_letter {
+    font-size: 100px;
+}
+
+#modal_1-intro h2 {
+    padding-left: 140px;
+    text-indent: -140px;
+}
+
